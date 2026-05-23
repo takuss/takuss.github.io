@@ -1,0 +1,33 @@
+/* 1. ページ全体の基本設定（html） */
+html {
+  font-size: 10px;
+  font-family: "Zen Old Mincho", sans-serif;
+  background-color: #223a70; /* 背景の紺色もここにまとめました */
+}
+body {
+  width: 600px;
+  margin: 0 auto;
+  background-color: #ff9500;
+  padding: 0 20px 20px 20px;
+  border: 5px solid black;
+}
+/* 2. 見出しの設定（h1） */
+h1 {
+  margin: 0;
+  padding: 20px 0;
+  color: #00539f;
+  text-shadow: 3px 3px 1px black;
+  text-align: center; /* 🌟この行を新しく書き足します！ */
+}
+/* 3. 本文とリストの設定（p, li） */
+p,
+li {
+  font-size: 16px;
+  line-height: 2;
+  letter-spacing: 1px;
+}
+img {
+  display: block;
+  margin: 0 auto;
+  max-width: 100%;
+}
